@@ -1,3 +1,5 @@
+SyncedUp is a clone of LinkedIn, is a social media platform that allows users to share their professional profiles, build professional connections, search and post jobs.
+
 - Feature 1: Profile - CRUD
 - Feature 2: Connections - CRUD
 - Feature 3: Posts - CRUD
@@ -7,10 +9,9 @@
 - Bonus: Live chat
 
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
-1. Hosting on Heroku (04/03/2018)
-2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+1. # Hosting on Heroku (04/03/2018)
+2. # New account creation, login, and guest/demo login (04/04/2018, 2 days)
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in (creating chirps & likes)
