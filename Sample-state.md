@@ -1,18 +1,11 @@
 {
   entities: {
-<br/>
-&nbsp&nbsp posts: {
-<br/>
-     &nbsp&nbsp&nbsp&nbsp 1: {
-<br/>
+    chirps: {
+      1: {
         id: 1,
-<br/>
         body: "bluebirds like blueberries",
-<br/>
         authorId: 11,
-<br/>
       },
-<br/>
       2: {
         id: 2,
         body: "bluebirds also like blue potatoes",
@@ -52,4 +45,4 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}
+}``````
