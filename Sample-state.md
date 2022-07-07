@@ -2,11 +2,17 @@
   entities: {
 <br/>
     posts: {
+<br/>
       1: {
+<br/>
         id: 1,
+<br/>
         body: "bluebirds like blueberries",
+<br/>
         authorId: 11,
+<br/>
       },
+<br/>
       2: {
         id: 2,
         body: "bluebirds also like blue potatoes",
