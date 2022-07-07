@@ -1,18 +1,19 @@
-+ /home
-/login
++ /home  (aka login)
+++ SessionForm
++ /signup
 SessionForm
-/signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
++ /user (user showpage)
+UserShow
+UserForm
++ /feed
+PostIndex
+PostIndexItem
+PostForm
++ /mynetwork
+ConnectionIndex
+ConnectionIndexItem
++ /jobs
+JobIndex
+JobIndexItem
++ /messaging
++ /notifications
