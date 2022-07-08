@@ -158,3 +158,17 @@ updated_at | datetime | not null
 - index on comment_id
 - belong_to user
 - belong_to comment
+
+## Messages
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+from_user_id | integer | not null, indexed, foreign key
+to_user_id | integer | not null, indexed, foreign key
+title | string | not null
+body | string | not null
+
+- from_user_id and to_user_id references users
+- index on from_user_id and to_user_id 
+- belong_to user
