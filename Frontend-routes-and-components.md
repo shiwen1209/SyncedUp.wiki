@@ -24,4 +24,4 @@
   * JobIndex
   * JobIndexItem
 + `/notifications`
-  * NoftificationIndex
+  * NotificationIndex
