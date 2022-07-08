@@ -15,29 +15,34 @@ session
 - `DELETE /api/session` - log out
 
 ### connections
-- `GET /api/connections`
-- `POST /api/connections`
-- `DELETE /api/connections/:id`
+- `GET /api/users/:userId/connections/` (Get all connections)
+- `GET /api/users/:userId/connections/:connectionId` (Get a single connection)
+- `POST /api/users/:userId/connections/` (Create a connection)
+- `DELETE /api/users/:userId/connections/:connectionId` (Delete a connection)
 
 ### posts
-- `GET /api/posts` - returns relevant posts (filtered by data/params)
-- `GET /api/posts/:id` - returns post
-- `POST /api/posts` - creates a post
-- `PATCH /api/posts/:id` - edit a post
-- `DELETE /api/posts/:id` - remove a post
-
-### likes
-- `POST /api/likes` - like a post
-- `DELETE /api/likes/:id` - unlike a post
+- `GET /api/users/:userId/posts/` (Get all posts)
+- `GET /api/users/:userId/posts/:postId` (Get a single post and associated comments and associated likes)
+- `POST /api/users/:userId/posts/` (Create a post)
+- `PATCH /api/users/:userId/posts/:postId` (Update a post)
+- `DELETE /api/users/:userId/posts/:postId` (Delete a post)
 
 ### comments
-- `POST /api/comments` - comment on a post
-- `DELETE /api/comments/:id` - delete a comment
-- `PATCH /api/comments/:id` - update a comment
+- `POST /api/users/:userId/posts/:postId/comments` (Create a comment)
+- `PATCH /api/users/:userId/posts/:postId/comments/:commentId` (Update a comment)
+- `DELETE /api/users/:userId/posts/:postId/comments/:commentId` (Delete a comment)
+
+### postLikes
+- `POST /api/users/:userId/posts/:postId/likes` (Create a like)
+- `DELETE /api/users/:userId/posts/:postId/likes/:likeId` (Delete a like)
+
+### commentLikes
+- `POST /api/users/:userId/posts/:postId/comments/:commentId/likes` (Create a like)
+- `DELETE /api/users/:userId/posts/:postId/comments/:commentId/likes/:likeId` (Delete a like)
 
 ### messages
-- `GET /api/messages` - returns all messages
-- `GET /api/messages/:id` - return a message
-- `POST /api/messages` - creates a message
-- `PATCH /api/messages/:id` - edit a message
-- `DELETE /api/messages/:id` - remove a message
+- `GET /api/users/:userId/messages` - returns all messages
+- `GET /api/users/:userId/messages/messageId` - return a message
+- `POST /api/users/:userId/messages`  - creates a message
+- `PATCH /api/users/:userId/messages/messageId` - edit a message
+- `DELETE /api/users/:userId/messages/messageId` - remove a message
