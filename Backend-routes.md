@@ -20,6 +20,7 @@ session
 - `POST /api/posts` - creates a post
 - `PATCH /api/posts/:id` - edit a post
 - `DELETE /api/posts/:id` - remove a post
+
 ### likes
 - `POST /api/likes` - like a post
 - `DELETE /api/likes/:id` - unlike a post
@@ -35,11 +36,3 @@ session
 - `POST /api/messages` - creates a message
 - `PATCH /api/messages/:id` - edit a message
 - `DELETE /api/messages/:id` - remove a message
-
-
-## BONUS
-### companies
-
-### company follows
-
-### company people
