@@ -9,16 +9,19 @@
   * PostIndex
   * PostIndexItem
   * PostForm
+  * CommentIndex
+  * CommentForm
 + `/myNetwork`
   * ConnectionIndex
   * ConnectionIndexItem
-+ `/jobs`
-  * JobIndex
-  * JobIndexItem
 + `/messaging`
   * MessageIndex
+  * MessageShow
   * MesageForm
 
 ### Bonus
++ `/jobs`
+  * JobIndex
+  * JobIndexItem
 + `/notifications`
   * NoftificationIndex
