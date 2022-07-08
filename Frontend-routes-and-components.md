@@ -1,4 +1,4 @@
-*  /home  (aka login)
+*  `/home`  (aka login)
 * * SessionForm
 + /signup
 * * SessionForm
