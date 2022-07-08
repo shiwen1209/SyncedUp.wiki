@@ -1,11 +1,13 @@
 SyncedUp is a clone of LinkedIn, is a social media platform that allows users to share their professional profiles, build professional connections, search and post jobs.
 
 - Feature 1: Profile - CRUD
+* * Company
+> > Professional
 - Feature 2: Connections - CRUD
 - Feature 3: Posts - CRUD
 - Feature 4: Feed
-- Feature 5: Notifications
 - Feature 6: Messaging
+- Bonus: Notifications
 - Bonus: Live chat
 
 
