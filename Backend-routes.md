@@ -3,8 +3,13 @@
 
 ## API Endpoints
 ### users
-- `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+- `GET /api/users/userId` - User's show page that returns the user profile information including the following:
+  * User title, position, about me and location info
+  * User associated experiences
+  * User associated educations
+  * User associated connections
 - `POST /api/users` - sign up
+  * User enter email and password to sign up 
 session
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
