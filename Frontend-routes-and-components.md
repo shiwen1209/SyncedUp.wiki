@@ -2,7 +2,7 @@
    * SessionForm
 + `/signUp`
    * SessionForm
-+ `/user` (user showpage)
++ `/userId` (user showpage)
   * UserShow
   * UserForm
 + `/feed`
