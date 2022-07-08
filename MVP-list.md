@@ -1,5 +1,5 @@
 ## MVP Summary
-SyncedUp is a clone of LinkedIn, is a social media platform that allows users to share their professional profiles, build professional connections, search and post jobs.
+SyncedUp is a clone of LinkedIn, is a social media platform that allows users to share their professional profiles, build professional connections, and search for other professionals and view their profiles
 
 - Feature 1: Hosting on Heroku
 - Feature 2: User Auth
