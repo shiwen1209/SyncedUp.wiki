@@ -17,7 +17,7 @@
 + `/messaging`
   * MessageIndex
   * MessageShow
-  * MesageForm
+  * MessageForm
 
 ### Bonus
 + `/jobs`
