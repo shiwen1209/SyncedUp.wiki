@@ -21,7 +21,7 @@ SyncedUp is a clone of LinkedIn, is a social media platform that allows users to
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating posts, comments and likes)
-## 3. Profile (for individual professionals) (1 day)
+## 3. Profile (for individual professionals) (2 day)
 - Users can create a public profile of their professional experience and educational background
 - Users can edit and update an existing profile
 - Users can delete a profile
@@ -43,7 +43,7 @@ SyncedUp is a clone of LinkedIn, is a social media platform that allows users to
 ## 7. Messaging (2 days)
 - User can create a message and send it to their connections
 - User can delete a message
-## 8. Search Users (1 day)
+## 8. Search Users (2 day)
 - Users can search for other users by typing their names in a search bar 
 ## 9. Production README (0.5 days)
 
