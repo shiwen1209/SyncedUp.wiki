@@ -1,5 +1,5 @@
 *  `/home`  (aka login)
-* * SessionForm
+   * SessionForm
 + `/signup`
 * * SessionForm
 + `/user` (user showpage)
