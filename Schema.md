@@ -1,18 +1,18 @@
-## Users
+## `users`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-email | string | not null, indexed, unique
-password_digest | string | not null
-session_token | string | not null, indexed, unique
-first_name | string | not null
-last_name | string | not null
-headline | string | not null
-current_position | string | not null
-about_me | string | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`email` | string | not null, indexed, unique
+`password_digest` | string | not null
+`session_token` | string | not null, indexed, unique
+`first_name` | string | not null
+`last_name` | string | not null
+`headline` | string | not null
+`current_position` | string | not null
+`about_me` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - index on email, unique: true
 - index on session_token, unique: true
@@ -22,71 +22,71 @@ updated_at | datetime | not null
 - has_many posts
 - has_many comments
 
-## Experiences
+## `experiences`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-user_id | integer | not null, indexed, foreign key
-title | string | not null, indexed
-company_name | string | not null
-employment_type | string | not null
-location | string | not null
-start_date | date | not null
-end_date | date | not null
-headline | string | not null
-current_position | string | not null
-about_me | string | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user_id` | integer | not null, indexed, foreign key
+`title` | string | not null, indexed
+`company_name` | string | not null
+`employment_type` | string | not null
+`location` | string | not null
+`start_date` | date | not null
+`end_date` | date | not null
+`headline` | string | not null
+`current_position` | string | not null
+`about_me` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - user_id references users
 - index on user_id
 - belongs_to user
 
-## Educations
+## `educations`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-user_id | integer | not null, indexed, foreign key
-school | string | not null
-degree | string | not null
-location | string | not null
-start_date | date | not null
-end_date | date | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user_id` | integer | not null, indexed, foreign key
+`school` | string | not null
+`degree` | string | not null
+`location` | string | not null
+`start_date` | date | not null
+`end_date` | date | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - user_id references users
 - index on user_id
 - belongs_to user
 
-## Connections
+## `connections`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-user1_id | integer | not null, indexed, foreign key
-user2_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user1_id` | integer | not null, indexed, foreign key
+`user2_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - user1_id references users
 - user2_id references users
 - index on user1_id
 - index on user2_id
 
-## Posts
+## `posts`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-title | string | not null
-body | string | not null
-author_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`title` | string | not null
+`body` | string | not null
+`author_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - author_id references users
 - index on author_id
@@ -94,17 +94,17 @@ updated_at | datetime | not null
 - has_many comments
 - has_many likes
 
-## Comments
+## `comments`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-title | string | not null
-body | string | not null
-post_id | integer | not null, indexed, foreign key
-author_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`title` | string | not null
+`body` | string | not null
+`post_id` | integer | not null, indexed, foreign key
+`author_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - post_id references posts
 - author_id references users
@@ -116,23 +116,23 @@ updated_at | datetime | not null
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-body | string | not null
-author_id | integer | not null, indexed, foreign key
-post_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`body` | string | not null
+`author_id` | integer | not null, indexed, foreign key
+`post_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 
-## PostLikes
+## `postLikes`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-user_id | integer | not null, indexed, foreign key
-post_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user_id` | integer | not null, indexed, foreign key
+`post_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - user_id references users
 - post_id references posts 
@@ -142,15 +142,15 @@ updated_at | datetime | not null
 - belong_to post
 
 
-## CommentLikes
+## `comment_likes`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-user_id | integer | not null, indexed, foreign key
-comment_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user_id` | integer | not null, indexed, foreign key
+`comment_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - user_id references users
 - comment_id references comments 
@@ -159,15 +159,15 @@ updated_at | datetime | not null
 - belong_to user
 - belong_to comment
 
-## Messages
+## `messages`
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
-from_user_id | integer | not null, indexed, foreign key
-to_user_id | integer | not null, indexed, foreign key
-title | string | not null
-body | string | not null
+`id` | integer | not null, primary key
+`from_user_id` | integer | not null, indexed, foreign key
+`to_user_id` | integer | not null, indexed, foreign key
+`title` | string | not null
+`body` | string | not null
 
 - from_user_id and to_user_id references users
 - index on from_user_id and to_user_id 
