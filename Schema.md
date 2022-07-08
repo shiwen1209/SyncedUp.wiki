@@ -28,12 +28,12 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 user_id | integer | not null, indexed, foreign key
-title | string | not null, indexed, unique
+title | string | not null, indexed
 company_name | string | not null
 employment_type | string | not null
-location | string | not null, indexed, unique
-start_date | date | not null, indexed, unique
-end_date | date | not null, indexed, unique
+location | string | not null, indexed
+start_date | date | not null, indexed
+end_date | date | not null, indexed
 headline | string | not null
 current_position | string | not null
 about_me | string | not null
@@ -50,11 +50,11 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 user_id | integer | not null, indexed, foreign key
-school | string | not null, indexed, unique
+school | string | not null
 degree | string | not null
-location | string | not null, indexed, unique
-start_date | date | not null, indexed, unique
-end_date | date | not null, indexed, unique
+location | string | not null
+start_date | date | not null
+end_date | date | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
