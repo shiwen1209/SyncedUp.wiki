@@ -26,7 +26,7 @@
         userId: 11,
         startDate: 2022/01/01,
         endDate: 2022/07/01,
-        degree: "Bachelor of Science"
+        degree: "Bachelor of Science",
         school: "Some University"
       },
     },
