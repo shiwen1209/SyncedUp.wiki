@@ -1,22 +1,22 @@
 *  `/home`  (aka login)
 * * SessionForm
-+ /signup
++ `/signup`
 * * SessionForm
-+ /user (user showpage)
++ `/user` (user showpage)
 * * UserShow
 * * UserForm
-+ /feed
++ `/feed`
 * * PostIndex
 * * PostIndexItem
 * * PostForm
-+ /mynetwork
++ `/mynetwork`
 * * ConnectionIndex
 * * ConnectionIndexItem
-+ /jobs
++ `/jobs`
 * * JobIndex
 * * JobIndexItem
-+ /messaging
++ `/messaging`
 * * MessageIndex
 * * MesageForm
-+ /notifications
++ `/notifications`
 * * NoftificationIndex
