@@ -7,4 +7,4 @@ SyncedUp is a clone of LinkedIn, is a social media platform that allows users to
 - [Schema](https://github.com/shiwen1209/SyncedUp/wiki/Schema)
 - [Sample state](https://github.com/shiwen1209/SyncedUp/wiki/Sample-state)
 - [Frontend routes and components](https://github.com/shiwen1209/SyncedUp/wiki/Frontend-routes-and-components)
-- [Backend routes](https://github.com/shiwen1209/SyncedUp/wiki/_new)
+- [Backend routes](https://github.com/shiwen1209/SyncedUp/wiki/Backend-routes)
