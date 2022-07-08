@@ -65,13 +65,13 @@
            userId: 2,
            commentId: 1
         }
-    }
+    },
     messages: {
         1: {
            id: 1, 
            fromUserId: 2,
            toUserId: 3,
-           title: "are you interested"
+           title: "are you interested",
            body: "create opportunity for you"
         }
     }
