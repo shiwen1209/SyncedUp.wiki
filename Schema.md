@@ -6,26 +6,113 @@ id | integer | not null, primary key
 email | string | not null, indexed, unique
 password_digest | string | not null
 session_token | string | not null, indexed, unique
-firstname | string | not null, indexed, unique
-lastname | string | not null, indexed, unique
+first_name | string | not null, indexed, unique
+last_name | string | not null, indexed, unique
 headline | string | not null
 current_position | string | not null
-lastname | string | not null
+about_me | string | not null
 created_at | datetime | not null
 updated_at | datetime | not null
+
+- index on email, unique: true
+- index on session_token, unique: true
+- has_many jobs
+- has_many educations
+- has_many connections 
+- has_many posts
+- has_many comments
+
+## Experiences
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+user_id | integer | not null, indexed, foreign key
+title | string | not null, indexed, unique
+company_name | string | not null
+employment_type | string | not null
+location | string | not null, indexed, unique
+start_date | date | not null, indexed, unique
+end_date | date | not null, indexed, unique
+headline | string | not null
+current_position | string | not null
+about_me | string | not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+- user_id references users
+- index on user_id
+- belongs_to user
+
+## Educations
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+user_id | integer | not null, indexed, foreign key
+school | string | not null, indexed, unique
+degree | string | not null
+location | string | not null, indexed, unique
+start_date | date | not null, indexed, unique
+end_date | date | not null, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+
+- user_id references users
+- index on user_id
+- belongs_to user
+
+## Connections
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+user1_id | integer | not null, indexed, foreign key
+user2_id | integer | not null, indexed, foreign key
+created_at | datetime | not null
+updated_at | datetime | not null
+
+- user1_id references users
+- user2_id references users
+- index on user1_id
+- index on user2_id
 
 ## Posts
 
 column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
+title | string | not null
 body | string | not null
 author_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
+- author_id references users
+- index on author_id
+- belongs_to user
+- has_many comments
+- has_many likes
 
-<h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: inherit; padding: 0px 0.2em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">comments</code></h2>
+## Comments
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+title | string | not null
+body | string | not null
+post_id | integer | not null, indexed, foreign key
+author_id | integer | not null, indexed, foreign key
+created_at | datetime | not null
+updated_at | datetime | not null
+
+- post_id references posts
+- author_id references users
+- index on post_id
+- index on author_id
+- belongs_to user
+- belongs_to post
+- has_many likes
 
 column name | data type | details
 -- | -- | --
@@ -37,7 +124,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 
-<h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: inherit; padding: 0px 0.2em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">Post likes</code></h2>
+## PostLikes
 
 column name | data type | details
 -- | -- | --
@@ -47,10 +134,15 @@ post_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-<ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><br class="Apple-interchange-newline">
+- user_id references users
+- post_id references posts 
+- index on user_id
+- index on post_id
+- belong_to user
+- belong_to post
 
 
-<h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: inherit; padding: 0px 0.2em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">comment likes</code></h2>
+## CommentLikes
 
 column name | data type | details
 -- | -- | --
@@ -60,4 +152,9 @@ comment_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-<ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><br class="Apple-interchange-newline">
+- user_id references users
+- comment_id references comments 
+- index on user_id
+- index on comment_id
+- belong_to user
+- belong_to comment
