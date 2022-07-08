@@ -1,6 +1,6 @@
 + `/home`  (aka login)
    * SessionForm
-+ `/signup`
++ `/signUp`
    * SessionForm
 + `/user` (user showpage)
   * UserShow
@@ -9,7 +9,7 @@
   * PostIndex
   * PostIndexItem
   * PostForm
-+ `/mynetwork`
++ `/myNetwork`
   * ConnectionIndex
   * ConnectionIndexItem
 + `/jobs`
