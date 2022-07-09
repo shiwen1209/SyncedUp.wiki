@@ -7,10 +7,14 @@ column name | data type | details
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
 `first_name` | string | not null
-`last_name` | string | not null
-`headline` | string | not null
-`current_position` | string | not null
-`about_me` | string | not null
+`last_name` | string |
+`pronouns` | string | select from 3
+`headline` | string |
+`about` | string |
+`industry` | string |
+`Location_country_region` | string |
+`Location_postcode` | string |
+`Location_city` | string |
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
