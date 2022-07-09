@@ -38,9 +38,6 @@ column name | data type | details
 `location` | string | not null
 `start_date` | date | not null
 `end_date` | date | not null
-`headline` | string | not null
-`current_position` | string | not null
-`about_me` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
