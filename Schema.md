@@ -101,6 +101,7 @@ column name | data type | details
 `id` | integer | not null, primary key
 `title` | string | not null
 `body` | string | not null
+`parent_comment_id` | integer | self-reference foreign key
 `post_id` | integer | not null, indexed, foreign key
 `author_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
@@ -113,6 +114,7 @@ column name | data type | details
 - belongs_to user
 - belongs_to post
 - has_many likes
+- has_one parent comment
 
 column name | data type | details
 -- | -- | --
