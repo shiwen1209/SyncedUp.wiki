@@ -41,8 +41,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- user_id references users
-- index on user_id
+- `user_id` references users
+- index on `user_id`
 - belongs_to user
 
 ## `educations`
@@ -59,8 +59,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- user_id references users
-- index on user_id
+- `user_id` references users
+- index on `user_id`
 - belongs_to user
 
 ## `connections`
@@ -73,10 +73,10 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- user1_id references users
-- user2_id references users
-- index on user1_id
-- index on user2_id
+- `user1_id` references users
+- `user2_id` references users
+- index on `user1_id`
+- index on `user2_id`
 
 ## `posts`
 
@@ -88,8 +88,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- author_id references users
-- index on author_id
+- `author_id` references users
+- index on `author_id`
 - belongs_to user
 - has_many comments
 - has_many likes
@@ -107,10 +107,10 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- post_id references posts
-- author_id references users
-- index on post_id
-- index on author_id
+- `post_id` references posts
+- `author_id` references users
+- index on `post_id`
+- index on `author_id`
 - belongs_to user
 - belongs_to post
 - has_many likes
@@ -127,10 +127,10 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- user_id references users
-- likable_id references posts or comments
-- index on user_id
-- index on likable_id
+- `user_id` references users
+- `likable_id` references posts or comments
+- index on `user_id`
+- index on `likable_id`
 - belong_to user
 - belong_to posts and comments
 
@@ -146,6 +146,6 @@ column name | data type | details
 `title` | string | not null
 `body` | string | not null
 
-- from_user_id and to_user_id references users
-- index on from_user_id and to_user_id 
+- `from_user_id` and `to_user_id` references users
+- index on `from_user_id` and `to_user_id` 
 - belong_to user
