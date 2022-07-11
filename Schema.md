@@ -126,40 +126,25 @@ column name | data type | details
 `updated_at` | datetime | not null
 
 
-## `postLikes`
+## `Likes` (Polymorphic)
 
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `user_id` | integer | not null, indexed, foreign key
-`post_id` | integer | not null, indexed, foreign key
+`likable_type` | string | not null, polymorphic: true
+`likable_id` | integer | not null, indexed, foreign key, polymorphic: true
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 - user_id references users
-- post_id references posts 
+- likable_id references posts or comments
 - index on user_id
-- index on post_id
+- index on likable_id
 - belong_to user
-- belong_to post
+- belong_to posts and comments
 
 
-## `comment_likes`
-
-column name | data type | details
--- | -- | --
-`id` | integer | not null, primary key
-`user_id` | integer | not null, indexed, foreign key
-`comment_id` | integer | not null, indexed, foreign key
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-
-- user_id references users
-- comment_id references comments 
-- index on user_id
-- index on comment_id
-- belong_to user
-- belong_to comment
 
 ## `messages`
 
