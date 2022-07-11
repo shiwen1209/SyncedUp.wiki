@@ -15,30 +15,26 @@ session
 - `DELETE /api/session` - log out
 
 ### connections
-- `GET /api/users/:userId/connections/` (Get all connections)
-- `GET /api/users/:userId/connections/:connectionId` (Get a single connection)
-- `POST /api/users/:userId/connections/` (Create a connection)
-- `DELETE /api/users/:userId/connections/:connectionId` (Delete a connection)
+- `GET /api/users/:userId/connections/` (Get all connections for one user)
+- `GET /api/connections/:id` (Get a single connection)
+- `POST /api/connections/` (Create a connection)
+- `GET /api/connections/:id` (Delete a connection)
 
 ### posts
-- `GET /api/users/:userId/posts/` (Get all posts)
-- `GET /api/users/:userId/posts/:postId` (Get a single post and associated comments and associated likes)
-- `POST /api/users/:userId/posts/` (Create a post)
-- `PATCH /api/users/:userId/posts/:postId` (Update a post)
-- `DELETE /api/users/:userId/posts/:postId` (Delete a post)
+- `GET /api/posts/` (Get all posts)
+- `GET /api/posts/:id` (Get a single post and associated comments and associated likes)
+- `POST /api/posts/` (Create a post)
+- `PATCH /api/posts/:id` (Update a post)
+- `DELETE /api/posts/:id`  (Delete a post)
 
 ### comments
-- `POST /api/users/:userId/posts/:postId/comments` (Create a comment)
-- `PATCH /api/users/:userId/posts/:postId/comments/:commentId` (Update a comment)
-- `DELETE /api/users/:userId/posts/:postId/comments/:commentId` (Delete a comment)
+- `POST /api/comments` (Create a comment)
+- `PATCH /api/comments/:id` (Update a comment)
+- `DELETE /api/comments/:id` (Delete a comment)
 
-### postLikes
-- `POST /api/users/:userId/posts/:postId/likes` (Create a like)
-- `DELETE /api/users/:userId/posts/:postId/likes/:likeId` (Delete a like)
-
-### commentLikes
-- `POST /api/users/:userId/posts/:postId/comments/:commentId/likes` (Create a like)
-- `DELETE /api/users/:userId/posts/:postId/comments/:commentId/likes/:likeId` (Delete a like)
+### likes
+- `POST /api/likes` (Create a like)
+- `DELETE /api/likes/:id` (Delete a like)
 
 ### messages
 - `GET /api/users/:userId/messages` - returns all messages
