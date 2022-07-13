@@ -99,7 +99,6 @@ column name | data type | details
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
-`title` | string | not null
 `body` | string | not null
 `parent_comment_id` | integer | self-reference foreign key
 `post_id` | integer | not null, indexed, foreign key
