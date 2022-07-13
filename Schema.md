@@ -100,9 +100,9 @@ column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `body` | string | not null
-`parent_comment_id` | integer | self-reference foreign key
 `post_id` | integer | not null, indexed, foreign key
-`author_id` | integer | not null, indexed, foreign key
+`commenter_id` | integer | not null, indexed, foreign key
+`parent_comment_id` | integer | self-reference foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
