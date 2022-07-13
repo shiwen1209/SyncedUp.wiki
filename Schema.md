@@ -107,13 +107,17 @@ column name | data type | details
 `updated_at` | datetime | not null
 
 - `post_id` references posts
-- `author_id` references users
+- `commenter_id` references users
+- `parent_comment_id` references comments
 - index on `post_id`
-- index on `author_id`
-- belongs_to user
+- index on `commenter_id`
+- index on `parent_comment_id`
+- belongs_to commenter
 - belongs_to post
+- belongs_to parent_comment
+- has many replies
 - has_many likes
-- has_one parent comment
+- has_one parent commenter
 
 ## `Likes` (Polymorphic)
 
