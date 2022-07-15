@@ -32,7 +32,7 @@ column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `user_id` | integer | not null, indexed, foreign key
-`title` | string | not null, indexed
+`title` | string | not null
 `company_name` | string | not null
 `employment_type` | string |
 `location` | string | 
