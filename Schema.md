@@ -34,10 +34,11 @@ column name | data type | details
 `user_id` | integer | not null, indexed, foreign key
 `title` | string | not null, indexed
 `company_name` | string | not null
-`employment_type` | string | not null
-`location` | string | not null
+`employment_type` | string |
+`location` | string | 
 `start_date` | date | not null
 `end_date` | date | not null
+`current_job` | boolean | 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
