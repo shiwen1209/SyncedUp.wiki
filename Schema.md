@@ -26,7 +26,7 @@ column name | data type | details
 - has_many posts
 - has_many comments
 
-## `experiences`
+## `experiences(both professional experience and educations)`
 
 column name | data type | details
 -- | -- | --
@@ -39,24 +39,7 @@ column name | data type | details
 `start_date` | date | not null
 `end_date` | date | not null
 `current_job` | boolean | 
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-
-- `user_id` references users
-- index on `user_id`
-- belongs_to user
-
-## `educations`
-
-column name | data type | details
--- | -- | --
-`id` | integer | not null, primary key
-`user_id` | integer | not null, indexed, foreign key
-`school` | string | not null
-`degree` | string | not null
-`location` | string | not null
-`start_date` | date | not null
-`end_date` | date | not null
+`exp_type` | string | not null, work or school
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
