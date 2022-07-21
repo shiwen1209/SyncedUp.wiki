@@ -3,8 +3,8 @@ SyncedUp is a clone of LinkedIn, is a social media platform that allows users to
 
 - Feature 1: Hosting on Heroku
 - Feature 2: User Auth
-- Feature 3: Profile (for individuals) - CRUD
-- Feature 4: Connections - CRUD
+- Feature 3: User Profile - CRUD
+- Feature 4: User Connections - CRUD
 - Feature 5: Feed (Posts / Comments / Likes) - CRUD
 - Feature 6: Search
 - Feature 7: Production Readme
