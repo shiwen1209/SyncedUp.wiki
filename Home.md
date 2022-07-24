@@ -1,4 +1,4 @@
-[SyncedUp Live](https://github.com/appacademy/bluebird/wiki/)
+[SyncedUp Live](https://syncedup1.herokuapp.com/)
 SyncedUp is a clone of LinkedIn, is a social media platform that allows users to share their professional profiles, build professional connections, search and post jobs.
 
 
